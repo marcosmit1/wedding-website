@@ -7,6 +7,9 @@ import { createClientComponentClient } from "@/lib/supabase/client";
 import { RSVPForm } from "@/components/rsvp-form";
 import { Button } from "@/components/ui/button";
 
+// Mark this page as dynamic to prevent pre-rendering
+export const dynamic = "force-dynamic";
+
 export default function InvitePage() {
   const params = useParams();
   const router = useRouter();

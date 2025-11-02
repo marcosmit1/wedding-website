@@ -7,6 +7,9 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Toast, ToastType } from "@/components/ui/toast";
 
+// Mark this page as dynamic to prevent pre-rendering
+export const dynamic = "force-dynamic";
+
 export default function LoginPage() {
   const router = useRouter();
   const supabase = createClientComponentClient();

@@ -7,6 +7,9 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Trash2, Edit2, Download, LogOut } from "lucide-react";
 
+// Mark this page as dynamic to prevent pre-rendering
+export const dynamic = "force-dynamic";
+
 interface Guest {
   id: string;
   full_name: string;
